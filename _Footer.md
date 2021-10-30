@@ -1,1 +1,1 @@
-[Contribution]() 💯  | [Join Discord]() 👍 | [Join Discussion](https://github.com/venkateshtantravahi/Python-0-to-hero-/discussions)
+[Contribution](https://github.com/venkateshtantravahi/Python-0-to-hero-/blob/main/contribution.md) 💯  | [Join Discord](https://discord.gg/WVbk79e6nh) 👍 | [Join Discussion](https://github.com/venkateshtantravahi/Python-0-to-hero-/discussions)
